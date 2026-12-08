@@ -1,0 +1,8 @@
+# LegendaryMace configuration
+enabled: true
+default-effect: RANDOM
+messages:
+  prefix: "&8[&6LegendaryMace&8] "
+  given: "&aAi primit Legendary Mace!"
+  no-permission: "&cNu ai permisiunea necesara."
+  disabled: "&cEfectele sunt dezactivate."
