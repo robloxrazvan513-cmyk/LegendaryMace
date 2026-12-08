@@ -1,0 +1,27 @@
+name: LegendaryMace
+version: 1.0.0
+main: ro.razvan.legendarymace.LegendaryMace
+api-version: '1.21'
+author: Razvan
+description: Mace legendary cu efecte speciale si meniu.
+commands:
+  mace:
+    description: Comenzi pentru LegendaryMace
+    usage: /mace [give|effects|preview|seteffect|random|toggle|reload]
+    permission: legendarymace.admin
+permissions:
+  legendarymace.admin:
+    description: Acces la comenzile administrative LegendaryMace
+    default: op
+  legendarymace.give:
+    description: Poate oferi LegendaryMace
+    default: op
+  legendarymace.gui:
+    description: Poate deschide meniul efectelor
+    default: true
+  legendarymace.effects:
+    description: Poate folosi efectele mace-ului
+    default: op
+  legendarymace.reload:
+    description: Poate reincarca setarile pluginului
+    default: op
